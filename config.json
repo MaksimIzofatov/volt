@@ -1,0 +1,26 @@
+{
+  "demo": true,
+  "telemetryUrl": "",
+  "refreshSeconds": 30,
+  "staleAfterSeconds": 120,
+  "mapCenter": [53.9045, 27.5615],
+  "mapZoom": 18,
+  "initialStationId": "MALANKA-GOMEL-KORONA",
+  "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+  "malankaUrl": "https://customer.malankabn.by/map",
+  "qrAllowedHosts": ["customer.malankabn.by", "malankabn.by", "www.malankabn.by"],
+  "stations": [],
+  "testStations": [
+    {
+      "id": "MALANKA-GOMEL-KORONA",
+      "name": "Malanka · ТЦ «Корона»",
+      "address": "Гомель, ул. Советская, 200",
+      "lat": 52.467628,
+      "lng": 30.980888,
+      "chargePoints": 6,
+      "powerPerPointKw": 50,
+      "connectorTypes": ["CCS2", "GB/T DC", "CHAdeMO"],
+      "catalogUrl": "https://evrace.by/malanka/gomel-sovetskaya-200"
+    }
+  ]
+}
